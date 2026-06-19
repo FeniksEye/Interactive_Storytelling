@@ -1,0 +1,23 @@
+﻿title: Start
+---
+
+<<play_fmod_oneshot "event:/Dialogue/EN/EN_Player_line0909db8">>
+
+===
+
+title: NPC
+---
+Player: Hello #line:0278c08 
+<<play_fmod_instance "event:/Music/AdaptiveMusic">>
+NPC: Hello, this is a sample showing off the localization #line:0b447a5 
+-> Neat #line:0909db8 
+    Player: great idea, I like it! #line:0c80885 
+    <<set_fmod_parameter "event:/Music/AdaptiveMusic" "Progression" 2>>
+    NPC: right? #line:0eadbfb 
+-> Dull #line:003c677 
+    Player: kinda dull and boring to be honest #line:0ea3fe2 
+    <<set_fmod_parameter "event:/Music/AdaptiveMusic" "Progression" 4>>
+    NPC: rude! #line:0c6804e 
+<<stop_fmod_instance "event:/Music/AdaptiveMusic">>
+
+===
